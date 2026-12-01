@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "harvestedAt": "2026-11-01T09:55:05.972Z",
+  "harvestedAt": "2026-12-01T20:10:14.101Z",
   "username": "gdewalters",
   "summary": {
-    "total": 120,
+    "total": 121,
     "festivals": 0,
-    "uniqueArtists": 86,
+    "uniqueArtists": 87,
     "byCountry": {
       "NZ": 69,
-      "GB": 50,
+      "GB": 51,
       "AU": 1
     }
   }

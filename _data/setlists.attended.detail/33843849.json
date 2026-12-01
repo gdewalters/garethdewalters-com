@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "harvestedAt": "2026-12-01T20:10:14.101Z",
+  "username": "gdewalters",
+  "setlist": {
+    "id": "33843849",
+    "eventDate": "21-08-2003",
+    "lastUpdated": "2020-07-21T10:38:31.139+0000",
+    "artist": {
+      "name": "stellastarr*",
+      "mbid": "d9294ec9-c754-43d5-8edc-8dd6f7297a70",
+      "tmid": null,
+      "disambiguation": ""
+    },
+    "venue": {
+      "name": "The Garage",
+      "city": "London",
+      "state": "England",
+      "stateCode": "ENG",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "coords": {
+        "lat": 51.5084152563931,
+        "long": -0.125532746315002
+      }
+    },
+    "tour": null,
+    "festival": null,
+    "url": "https://www.setlist.fm/setlist/stellastarr/2003/the-garage-london-england-33843849.html",
+    "sets": []
+  }
+}

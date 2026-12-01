@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "harvestedAt": "2026-11-01T09:55:05.972Z",
+  "harvestedAt": "2026-12-01T20:10:14.101Z",
   "username": "gdewalters",
-  "count": 120,
+  "count": 121,
   "items": [
     {
       "id": "2b7228f2",
@@ -757,6 +757,19 @@
       "tour": "Strays World Tour",
       "url": "https://www.setlist.fm/setlist/janes-addiction/2003/carling-apollo-hammersmith-london-england-23d638c7.html",
       "lastUpdated": "2016-01-20T17:19:36.000+0000"
+    },
+    {
+      "id": "33843849",
+      "eventDate": "21-08-2003",
+      "artist": "stellastarr*",
+      "venue": "The Garage",
+      "city": "London",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "festival": null,
+      "tour": null,
+      "url": "https://www.setlist.fm/setlist/stellastarr/2003/the-garage-london-england-33843849.html",
+      "lastUpdated": "2020-07-21T10:38:31.139+0000"
     },
     {
       "id": "4bcbeb9a",
@@ -1565,5 +1578,5 @@
       "lastUpdated": "2014-09-24T17:54:56.000+0000"
     }
   ],
-  "__integrityHash": "f1c293658e584a26d78465311e9480d6e140947ec0972146497b0a4513e800ef"
+  "__integrityHash": "de94a8a2218ca5cca0d5f2c7d56293c939f969697ede018f8cc3b0cd68f365e0"
 }

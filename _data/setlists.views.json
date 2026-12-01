@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "harvestedAt": "2026-11-01T09:55:05.972Z",
+  "harvestedAt": "2026-12-01T20:10:14.101Z",
   "byYear": {
     "1988": [
       "23c06097",
@@ -90,6 +90,7 @@
     "2003": [
       "23c59077",
       "23d638c7",
+      "33843849",
       "4bcbeb9a",
       "6bd85256",
       "2bd1f4c6"
@@ -354,6 +355,9 @@
       "23d638c7",
       "13c2093d"
     ],
+    "stellastarr*": [
+      "33843849"
+    ],
     "The Datsuns": [
       "4bcbeb9a"
     ],
@@ -599,6 +603,9 @@
     "Carling Apollo Hammersmith, London, GB": [
       "23d638c7"
     ],
+    "The Garage, London, GB": [
+      "33843849"
+    ],
     "Shepherd's Bush Empire, London, GB": [
       "4bcbeb9a",
       "33d1f4b9",
@@ -764,6 +771,7 @@
       "13d67985",
       "23c59077",
       "23d638c7",
+      "33843849",
       "4bcbeb9a",
       "6bd85256",
       "2bd1f4c6",
@@ -830,6 +838,19 @@
       "tour": null,
       "url": "https://www.setlist.fm/setlist/dimmer/2018/powerstation-auckland-new-zealand-3974517.html",
       "lastUpdated": "2020-05-06T18:37:56.010+0000"
+    },
+    "33843849": {
+      "id": "33843849",
+      "eventDate": "21-08-2003",
+      "artist": "stellastarr*",
+      "venue": "The Garage",
+      "city": "London",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "festival": null,
+      "tour": null,
+      "url": "https://www.setlist.fm/setlist/stellastarr/2003/the-garage-london-england-33843849.html",
+      "lastUpdated": "2020-07-21T10:38:31.139+0000"
     },
     "73465651": {
       "id": "73465651",
@@ -2379,5 +2400,5 @@
       "lastUpdated": "2014-09-24T17:54:56.000+0000"
     }
   },
-  "__integrityHash": "591a1c4ef8455ca1f95b59527753073a83cb14f6b3cf5d561236fded15d05731"
+  "__integrityHash": "3ecc184e70544a4e39043fb83696bc878f43caf421a3753bb627c40d4e5d085b"
 }
